@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Kör Nokta • Fener 09</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="world"></canvas>
+<section id="home">
+ <div class="brand"><svg width="40" height="40" viewBox="0 0 40 40"><path fill="currentColor" d="M5 31h30l-3 4H8zM13 29l3-14h8l3 14-7-3zm2-16V8l5-4 5 4v5zm-3-4v5L0 17V6zm16 0 12-3v11l-12-3z"/></svg> FENER <span>09</span></div>
+ <main>
+  <div class="eyebrow"><i></i> SOSYAL ÇIKARIM OYUNU</div>
+  <h1>KÖR<br><em>NOKTA</em></h1>
+  <div class="tag">Fırtına yaklaşıyor. Aramızda bir gölge var.</div>
+  <div class="menu">
+   <button class="primary" data-act="quick"><i data-icon="play"></i> Hızlı oyna <small>BOTLARLA</small></button>
+   <button data-act="online"><i data-icon="users"></i> Arkadaşlarla oyna <i data-icon="arrow"></i></button>
+   <div><button data-act="guide"><i data-icon="book"></i> Rol rehberi</button><button data-act="help"><i data-icon="help"></i> Nasıl oynanır?</button></div>
+  </div>
+ </main>
+ <div class="coord">57° 18′ K &nbsp; / &nbsp; 08° 24′ B <b></b> KUZEY ATLANTİK</div>
+</section>
+<div id="hud" hidden>
+ <div id="objectives"></div><div id="where"></div><div id="hazard"></div>
+ <div id="msg"></div><div id="self"></div><div id="actions"></div>
+</div>
+<div id="tools">
+ <button data-act="mic" title="Mikrofon" hidden></button>
+ <button data-act="map" title="Harita (M)" hidden><i data-icon="map"></i></button>
+ <button data-act="audio" title="Oyun sesi"></button>
+ <button data-act="screen" title="Tam ekran"><i data-icon="screen"></i></button>
+ <button data-act="pause" title="Menü (Esc)" hidden><i data-icon="pause"></i></button>
+</div>
+<div id="modal" hidden></div><div id="toast" hidden></div>
+<script src="engine.js"></script><script src="sound.js"></script><script src="draw.js"></script><script src="workshop.js"></script><script src="client.js"></script>
+</body></html>

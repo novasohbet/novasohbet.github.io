@@ -16,5 +16,7 @@
       '<p style="opacity:.7;font-size:13px">WebView2 sürümü: ' + (ua ? ua[2] : '?') + ' (en az 120 gerekli)<br>Hata: ' + (first || 'yanıt yok') + '<br>Kayıt: %LOCALAPPDATA%\\NOVA2\\nova.log</p>' +
       '<p style="opacity:.7;font-size:13px">Kapatmak için sağ alttaki NOVA simgesine sağ tıklayıp Çıkış\'ı seç.</p></div>';
     (document.body || document.documentElement).appendChild(d);
+    // Yalnız yavaş açıldıysa uyarı arayüzün üstünde kalmasın
+    var w = setInterval(function () { if (window.__novaOk) { clearInterval(w); d.parentNode.removeChild(d); } }, 300);
   }, 4000);
 })();

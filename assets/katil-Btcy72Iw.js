@@ -1,0 +1,1 @@
+export{ir as katil}from"./main-CSYv-ZLp.js";

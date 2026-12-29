@@ -1,0 +1,1 @@
+import{i as e,vt as t,yt as n}from"./client-AqDzZ7q1.js";import{Q as r,v as i}from"./main-BeldWJru.js";import{t as a}from"./Kutu-CawAhFs_.js";import{t as o}from"./Satir-CvegHpUX.js";function s(s,c){n(c,!1),e(),a(s,{children:(e,t)=>{o(e,{get s(){return r.kullanici},sar:!0,children:(e,t)=>{i(e,{})},$$slots:{default:!0}})},$$slots:{default:!0}}),t()}export{s as default};

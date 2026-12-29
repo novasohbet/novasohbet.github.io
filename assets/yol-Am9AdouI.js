@@ -1,1 +1,0 @@
-function e(e,t,n){return!n&&e.mediaTcp===!0?`tcp`:(n?e.webP2p===!0:t!==!1)?`dogrudan`:`sunucu`}function t(e,t){if(e===`tcp`)return{ayarlar:{mediaTcp:!0},ses:null};let n=e===`dogrudan`;return{ayarlar:t?{webP2p:n}:{mediaTcp:!1},ses:{p2p:n}}}export{e as n,t};

@@ -1,0 +1,1 @@
+import{Ot as e,P as t,Q as n,V as r,b as i,t as a,ut as o,z as s}from"./client-BECBKX-S.js";var c=r(`<div><!></div>`);function l(r,l){let u=a(l,`sik`,3,!1);var d=c();let f;var p=n(d);t(p,()=>l.children),e(d),o(()=>f=i(d,1,`kutu svelte-15wcwm7`,null,f,{sik:u()})),s(r,d)}export{l as t};

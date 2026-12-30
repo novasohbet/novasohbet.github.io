@@ -1,0 +1,1 @@
+export{Gr as katil}from"./main-onYEbzkl.js";

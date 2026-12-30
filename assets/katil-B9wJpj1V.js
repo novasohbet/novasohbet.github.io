@@ -1,1 +1,0 @@
-export{Ur as katil}from"./main-77ECl9tO.js";

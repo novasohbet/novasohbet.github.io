@@ -1,1 +1,0 @@
-import{$ as e,B as t,F as n,H as r,dt as i,h as a,kt as o,t as s}from"./client-CgGa3BbP.js";var c=r(`<p class="alt-not svelte-18yg4ra"><!></p>`);function l(r,l){let u=s(l,`canli`,3,!1);var d=c(),f=e(d);n(f,()=>l.children),o(d),i(()=>a(d,`role`,u()?`status`:void 0)),t(r,d)}export{l as t};

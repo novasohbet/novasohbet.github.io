@@ -1,1 +1,0 @@
-import{$ as e,B as t,F as n,H as r,dt as i,kt as a,t as o,x as s}from"./client-CgGa3BbP.js";var c=r(`<div><!></div>`);function l(r,l){let u=o(l,`sik`,3,!1);var d=c();let f;var p=e(d);n(p,()=>l.children),a(d),i(()=>f=s(d,1,`kutu svelte-15wcwm7`,null,f,{sik:u()})),t(r,d)}export{l as t};

@@ -1,0 +1,1 @@
+import{At as e,I as t,U as n,V as r,et as i,ft as a,g as o,t as s}from"./client-BPQvDlPz.js";var c=n(`<p class="alt-not svelte-18yg4ra"><!></p>`);function l(n,l){let u=s(l,`canli`,3,!1);var d=c(),f=i(d);t(f,()=>l.children),e(d),a(()=>o(d,`role`,u()?`status`:void 0)),r(n,d)}export{l as t};

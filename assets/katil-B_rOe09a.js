@@ -1,0 +1,1 @@
+export{Nr as katil}from"./main-LyDpoSaQ.js";

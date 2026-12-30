@@ -1,1 +1,0 @@
-import{Ot as e,P as t,Q as n,V as r,m as i,t as a,ut as o,z as s}from"./client-BECBKX-S.js";var c=r(`<p class="alt-not svelte-18yg4ra"><!></p>`);function l(r,l){let u=a(l,`canli`,3,!1);var d=c(),f=n(d);t(f,()=>l.children),e(d),o(()=>i(d,`role`,u()?`status`:void 0)),s(r,d)}export{l as t};

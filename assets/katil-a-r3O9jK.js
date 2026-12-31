@@ -1,1 +1,0 @@
-export{Jr as katil}from"./main-jliJXEZq.js";
